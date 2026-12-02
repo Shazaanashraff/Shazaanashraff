@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile/card.svg" alt="Profile card" width="100%">
+</p>
+
 ## Hi there 👋
 
 ![snake gif](https://github.com/Shazaanashraff/Shazaanashraff/blob/output/github-snake-dark.svg)

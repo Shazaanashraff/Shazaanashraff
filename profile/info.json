@@ -1,0 +1,54 @@
+{
+  "handle": "Shazaanashraff",
+  "title": { "name": "shazaanashraff", "host": "github" },
+
+  "stats": {
+    "repos": 0,
+    "stars": 0,
+    "followers": 0,
+    "account_created": null
+  },
+
+  "sections": [
+    {
+      "name": "About",
+      "rows": [
+        { "key": "OS", "value": "TODO" },
+        { "key": "Host", "value": "TODO" },
+        { "key": "IDE", "value": "TODO" },
+        { "key": "Uptime", "value": "{uptime}" }
+      ]
+    },
+    {
+      "name": "Languages",
+      "rows": [
+        { "key": "Languages.Programming", "value": "TODO" },
+        { "key": "Languages.Computer", "value": "TODO" },
+        { "key": "Languages.Real", "value": "TODO" }
+      ]
+    },
+    {
+      "name": "Hobbies",
+      "rows": [
+        { "key": "Hobbies.Software", "value": "TODO" },
+        { "key": "Hobbies.Hardware", "value": "TODO" }
+      ]
+    },
+    {
+      "name": "Contact",
+      "rows": [
+        { "key": "Email", "value": "TODO" },
+        { "key": "LinkedIn", "value": "TODO" },
+        { "key": "Website", "value": "TODO" }
+      ]
+    },
+    {
+      "name": "GitHub Stats",
+      "rows": [
+        { "key": "Repos", "value": "{repos}" },
+        { "key": "Stars", "value": "{stars}" },
+        { "key": "Followers", "value": "{followers}" }
+      ]
+    }
+  ]
+}
