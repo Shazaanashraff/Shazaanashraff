@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="901" height="559" viewBox="0 0 901 559" role="img" aria-label="profile card">
-<rect x="0.5" y="0.5" width="900" height="558" rx="10" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1002" height="559" viewBox="0 0 1002 559" role="img" aria-label="profile card">
+<rect x="0.5" y="0.5" width="1001" height="558" rx="10" fill="#0d1117" stroke="#30363d"/>
 <g font-family="ui-monospace, SFMono-Regular, Consolas, &#x27;DejaVu Sans Mono&#x27;, &#x27;Liberation Mono&#x27;, monospace" font-size="14" xml:space="preserve" dominant-baseline="alphabetic">
 <text x="22" y="39" fill="#c9d1d9">        .                                 </text>
 <text x="408" y="39"><tspan fill="#ffffff" font-weight="bold">shazaanashraff</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#ffffff" font-weight="bold">github</tspan></text>
@@ -10,11 +10,11 @@
 <text x="22" y="96" fill="#c9d1d9">     +%%#+-   +@%**#@%   #@.-@+     :%@+  </text>
 <text x="408" y="96"><tspan fill="#d2a8ff" font-weight="bold">- About </tspan><tspan fill="#30363d">------------------------------------------------</tspan></text>
 <text x="22" y="115" fill="#c9d1d9">       -+#@%: +@%==*@%  -@@+*@@.   =@%:   </text>
-<text x="408" y="115"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">OS:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.....................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
+<text x="408" y="115"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">OS:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.....................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">Windows 11</tspan></text>
 <text x="22" y="134" fill="#c9d1d9">     =:  .%@+ +@#  -@%  %@+==*@* .#@#:... </text>
-<text x="408" y="134"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Host:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">...................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
+<text x="408" y="134"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Host:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">...................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">Own machine</tspan></text>
 <text x="22" y="153" fill="#c9d1d9">     #%%%%%*. =%*  -%# -%#   .%%.=@%%%%%%=</text>
-<text x="408" y="153"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">IDE:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">....................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
+<text x="408" y="153"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">IDE:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">....................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">VS Code</tspan></text>
 <text x="22" y="172" fill="#c9d1d9">       ...     .    .          .    ..... </text>
 <text x="408" y="172"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Uptime:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">2 years, 11 months, 21 days</tspan></text>
 <text x="22" y="191" fill="#c9d1d9">                             .            </text>
@@ -22,22 +22,22 @@
 <text x="22" y="210" fill="#c9d1d9">           .%@%:     +@@*   -%%=  *%-     </text>
 <text x="408" y="210"><tspan fill="#d2a8ff" font-weight="bold">- Languages </tspan><tspan fill="#30363d">--------------------------------------------</tspan></text>
 <text x="22" y="229" fill="#c9d1d9">           *@*@#    .@##@:  -@@@: *@-     </text>
-<text x="408" y="229"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Languages.Programming:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">..</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
+<text x="408" y="229"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Languages.Programming:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">..</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TypeScript, Python, Rust</tspan></text>
 <text x="22" y="248" fill="#c9d1d9">          .@# *@-   *@:.@#  -@+*@ *@-     </text>
-<text x="408" y="248"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Languages.Computer:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.....</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
+<text x="408" y="248"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Languages.Computer:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.....</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">HTML, CSS, YAML</tspan></text>
 <text x="22" y="267" fill="#c9d1d9">          *@%*#@#  :@@**@@- -@* %**@-     </text>
-<text x="408" y="267"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Languages.Real:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.........</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
+<text x="408" y="267"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Languages.Real:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.........</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">English, Tamil, Sinhala</tspan></text>
 <text x="22" y="286" fill="#c9d1d9">         :@%---#@= #@+--=@% -@* :@@@-     </text>
 <text x="408" y="286"><tspan fill="#e6edf3"></tspan></text>
 <text x="22" y="305" fill="#c9d1d9">         +%=   -%*:%#    #%::%+  -%%-     </text>
 <text x="408" y="305"><tspan fill="#d2a8ff" font-weight="bold">- Hobbies </tspan><tspan fill="#30363d">----------------------------------------------</tspan></text>
-<text x="408" y="324"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Hobbies.Software:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.......</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
-<text x="408" y="343"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Hobbies.Hardware:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.......</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
-<text x="408" y="362"><tspan fill="#e6edf3"></tspan></text>
-<text x="408" y="381"><tspan fill="#d2a8ff" font-weight="bold">- Contact </tspan><tspan fill="#30363d">----------------------------------------------</tspan></text>
-<text x="408" y="400"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Email:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">..................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
-<text x="408" y="419"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">LinkedIn:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
-<text x="408" y="438"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Website:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">TODO</tspan></text>
+<text x="408" y="324"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Hobbies.Software:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">.......</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">Game dev, mobile apps, PC software</tspan></text>
+<text x="408" y="343"><tspan fill="#e6edf3"></tspan></text>
+<text x="408" y="362"><tspan fill="#d2a8ff" font-weight="bold">- Contact </tspan><tspan fill="#30363d">----------------------------------------------</tspan></text>
+<text x="408" y="381"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Email:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">..................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">mohamedshazaan7@gmail.com</tspan></text>
+<text x="408" y="400"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">LinkedIn:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">linkedin.com/in/mohamed-shazaan-661442219</tspan></text>
+<text x="408" y="419"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Instagram:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">..............</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">@im_shazaan</tspan></text>
+<text x="408" y="438"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Discord:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">841335750129221723</tspan></text>
 <text x="408" y="457"><tspan fill="#e6edf3"></tspan></text>
 <text x="408" y="476"><tspan fill="#d2a8ff" font-weight="bold">- GitHub Stats </tspan><tspan fill="#30363d">-----------------------------------------</tspan></text>
 <text x="408" y="495"><tspan fill="#e6edf3"> </tspan><tspan fill="#79c0ff">Repos:</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#484f58">..................</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3">31</tspan></text>
