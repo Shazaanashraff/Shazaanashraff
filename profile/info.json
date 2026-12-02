@@ -13,33 +13,33 @@
     {
       "name": "About",
       "rows": [
-        { "key": "OS", "value": "TODO" },
-        { "key": "Host", "value": "TODO" },
-        { "key": "IDE", "value": "TODO" },
+        { "key": "OS", "value": "Windows 11" },
+        { "key": "Host", "value": "Own machine" },
+        { "key": "IDE", "value": "VS Code" },
         { "key": "Uptime", "value": "{uptime}" }
       ]
     },
     {
       "name": "Languages",
       "rows": [
-        { "key": "Languages.Programming", "value": "TODO" },
-        { "key": "Languages.Computer", "value": "TODO" },
-        { "key": "Languages.Real", "value": "TODO" }
+        { "key": "Languages.Programming", "value": "TypeScript, Python, Rust" },
+        { "key": "Languages.Computer", "value": "HTML, CSS, YAML" },
+        { "key": "Languages.Real", "value": "English, Tamil, Sinhala" }
       ]
     },
     {
       "name": "Hobbies",
       "rows": [
-        { "key": "Hobbies.Software", "value": "TODO" },
-        { "key": "Hobbies.Hardware", "value": "TODO" }
+        { "key": "Hobbies.Software", "value": "Game dev, mobile apps, PC software" }
       ]
     },
     {
       "name": "Contact",
       "rows": [
-        { "key": "Email", "value": "TODO" },
-        { "key": "LinkedIn", "value": "TODO" },
-        { "key": "Website", "value": "TODO" }
+        { "key": "Email", "value": "mohamedshazaan7@gmail.com" },
+        { "key": "LinkedIn", "value": "linkedin.com/in/mohamed-shazaan-661442219" },
+        { "key": "Instagram", "value": "@im_shazaan" },
+        { "key": "Discord", "value": "841335750129221723" }
       ]
     },
     {
