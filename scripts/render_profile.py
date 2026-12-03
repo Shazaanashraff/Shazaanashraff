@@ -30,7 +30,17 @@ CHAR_W = 8.4
 LINE_H = 19
 PAD_X = 22
 PAD_Y = 20
-GAP_COLS = 4          # blank columns between the art and the info
+# The art uses a smaller font than the text so it can be drawn with many more
+# characters (a recognisable face needs ~100 columns). 0.6em per glyph; the
+# cell aspect (width / height) must match --cell in scripts/photo_to_ascii.py.
+ART_FONT_SIZE = 9
+ART_CHAR_W = 5.4
+ART_LINE_H = 12.27    # 5.4 / 12.27 = 0.44
+# Denser glyphs are drawn brighter too, which gives the art more tonal range
+# than ten glyphs alone. Keep in step with RAMP in scripts/photo_to_ascii.py.
+ART_RAMP = " .:-=+*#%@"
+ART_SHADES = ["#161b22", "#4b535d", "#6b7480", "#7b8591", "#8d97a3", "#a0a9b4", "#b4bcc6", "#cbd2da", "#e3e8ee", "#ffffff"]
+GAP_PX = 34           # blank space between the art and the info, in pixels
 KEY_W = 24            # width of "Key:" plus its dot leader, in characters
 RULE_W = 56           # width of "- Section ----" header lines, in characters
 
@@ -175,15 +185,35 @@ def segment_svg(text, color, weight=None):
     return f"<tspan{attrs}>{html.escape(text, quote=False)}</tspan>"
 
 
+def shade_art_line(line):
+    """One <tspan> per run of glyphs that share a shade."""
+    runs = []
+    for ch in line:
+        shade = ART_SHADES[ART_RAMP.index(ch)] if ch in ART_RAMP else ART_SHADES[-1]
+        if runs and runs[-1][0] == shade:
+            runs[-1][1] += ch
+        else:
+            runs.append([shade, ch])
+    return "".join(
+        f'<tspan fill="{shade}">{html.escape(text, quote=False)}</tspan>' if text.strip() else text
+        for shade, text in runs
+    )
+
+
 def render_svg(art_lines, info_lines):
     art_cols = max((len(l) for l in art_lines), default=0)
     info_cols = max((line_width(l) for l in info_lines), default=0)
-    total_cols = art_cols + GAP_COLS + info_cols
-    n_lines = max(len(art_lines), len(info_lines))
+    art_w = art_cols * ART_CHAR_W
+    art_h = len(art_lines) * ART_LINE_H
+    info_h = len(info_lines) * LINE_H
+    body_h = max(art_h, info_h)
 
-    width = round(PAD_X * 2 + total_cols * CHAR_W)
-    height = round(PAD_Y * 2 + n_lines * LINE_H + 6)
-    info_x = round(PAD_X + (art_cols + GAP_COLS) * CHAR_W)
+    width = round(PAD_X * 2 + art_w + GAP_PX + info_cols * CHAR_W)
+    height = round(PAD_Y * 2 + body_h + 6)
+    info_x = round(PAD_X + art_w + GAP_PX)
+    # Centre whichever column is shorter against the taller one.
+    art_top = PAD_Y + (body_h - art_h) / 2
+    info_top = PAD_Y + (body_h - info_h) / 2
 
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
@@ -194,18 +224,19 @@ def render_svg(art_lines, info_lines):
         f'xml:space="preserve" dominant-baseline="alphabetic">',
     ]
 
-    for i in range(n_lines):
-        y = round(PAD_Y + (i + 1) * LINE_H)
-        if i < len(art_lines) and art_lines[i]:
-            out.append(
-                f'<text x="{round(PAD_X)}" y="{y}" fill="{THEME["art"]}">'
-                f'{html.escape(art_lines[i], quote=False)}</text>'
-            )
-        if i < len(info_lines) and info_lines[i]:
-            spans = "".join(
-                segment_svg(seg[0], seg[1], seg[2] if len(seg) > 2 else None) for seg in info_lines[i]
-            )
-            out.append(f'<text x="{info_x}" y="{y}">{spans}</text>')
+    out.append(f'<g font-size="{ART_FONT_SIZE}" xml:space="preserve">')
+    for i, line in enumerate(art_lines):
+        if line.strip():
+            y = round(art_top + (i + 1) * ART_LINE_H, 1)
+            out.append(f'<text x="{PAD_X}" y="{y}">{shade_art_line(line)}</text>')
+    out.append("</g>")
+
+    for i, segments in enumerate(info_lines):
+        if not any(seg[0] for seg in segments):
+            continue
+        y = round(info_top + (i + 1) * LINE_H)
+        spans = "".join(segment_svg(seg[0], seg[1], seg[2] if len(seg) > 2 else None) for seg in segments)
+        out.append(f'<text x="{info_x}" y="{y}">{spans}</text>')
 
     out.append("</g>")
     out.append("</svg>")
