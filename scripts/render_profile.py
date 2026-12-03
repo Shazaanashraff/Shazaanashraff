@@ -186,17 +186,26 @@ def segment_svg(text, color, weight=None):
 
 
 def shade_art_line(line):
-    """One <tspan> per run of glyphs that share a shade."""
-    runs = []
-    for ch in line:
+    """One <tspan> per run of glyphs that share a shade.
+
+    Every run gets an explicit x and textLength, so the art keeps its proportions
+    whatever monospace font the viewer falls back to (Consolas, Menlo, DejaVu...
+    all have different glyph widths).
+    """
+    runs = []  # [shade, first column, text]
+    for col, ch in enumerate(line):
+        if ch == " ":
+            continue
         shade = ART_SHADES[ART_RAMP.index(ch)] if ch in ART_RAMP else ART_SHADES[-1]
-        if runs and runs[-1][0] == shade:
-            runs[-1][1] += ch
+        if runs and runs[-1][0] == shade and runs[-1][1] + len(runs[-1][2]) == col:
+            runs[-1][2] += ch
         else:
-            runs.append([shade, ch])
+            runs.append([shade, col, ch])
     return "".join(
-        f'<tspan fill="{shade}">{html.escape(text, quote=False)}</tspan>' if text.strip() else text
-        for shade, text in runs
+        f'<tspan x="{round(PAD_X + col * ART_CHAR_W, 2)}" fill="{shade}" '
+        f'textLength="{round(len(text) * ART_CHAR_W, 2)}" lengthAdjust="spacing">'
+        f'{html.escape(text, quote=False)}</tspan>'
+        for shade, col, text in runs
     )
 
 
@@ -228,7 +237,7 @@ def render_svg(art_lines, info_lines):
     for i, line in enumerate(art_lines):
         if line.strip():
             y = round(art_top + (i + 1) * ART_LINE_H, 1)
-            out.append(f'<text x="{PAD_X}" y="{y}">{shade_art_line(line)}</text>')
+            out.append(f'<text y="{y}">{shade_art_line(line)}</text>')
     out.append("</g>")
 
     for i, segments in enumerate(info_lines):
